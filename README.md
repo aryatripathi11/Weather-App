@@ -1,26 +1,23 @@
 # 🌤️ Weather App
 
-A responsive weather web application built with **React**, **Tailwind CSS**, and **Vite**. Search for a city to view current temperature, humidity, and wind speed.
+A responsive, card-based weather web application built with vanilla **HTML**, **CSS**, and **JavaScript**. Search for any city worldwide to view real-time temperature, humidity, and wind speed.
 
 ## 🚀 Live Demo
 [View Live App](https://aryatripathi11.github.io/Weather-App/)
 
 ## ✨ Features
-- 🔍 **City Search:** Look up current weather conditions by city name.
-- 🌡️ **Core Metrics:** Displays temperature (°C), humidity (%), and wind speed (km/h).
-- 🌦️ **Condition Visuals:** Updates weather icons to match current conditions.
-- 🎨 **Responsive Layout:** Styled with Tailwind CSS utility classes.
+- 🔍 **City Search:** Look up current weather conditions for any city.
+- 🌡️ **Core Metrics:** Displays live temperature (°C), humidity (%), and wind speed (km/h).
+- 🌦️ **Dynamic Weather Icons:** Updates the visual icon based on current weather conditions.
+- 🎨 **Clean Card Layout:** Minimal, side-by-side layout for humidity and wind details inside a compact weather card.
 
 ## 🛠️ Tech Stack
-- **HTML5** – App markup and page structure
-- **React.js** – Component UI and state handling
-- **Tailwind CSS** – Utility-first styling and responsive layout
-- **Vite** – Fast development server and build tool
-- **JavaScript** – API requests and response formatting
+- **HTML5** – App markup and page structure (`index.html`)
+- **CSS3** – Styling and responsive card layout (`style.css`)
+- **JavaScript (ES6+)** – Weather API fetching and DOM updates (`script.js`)
 
-## 💻 Run Locally
-```bash
-git clone [https://github.com/aryatripathi11/Weather-App.git](https://github.com/aryatripathi11/Weather-App.git)
-cd Weather-App
-npm install
-npm run dev
+## 📂 Project Structure
+```text
+├── index.html
+├── style.css
+├── script.js
