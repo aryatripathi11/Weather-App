@@ -16,7 +16,7 @@ A responsive weather web application built with **React**, **Tailwind CSS**, and
 - **React.js** – Component UI and state handling
 - **Tailwind CSS** – Utility-first styling and responsive layout
 - **Vite** – Fast development server and build tool
-- **JavaScript (ES6+)** – API requests and response formatting
+- **JavaScript** – API requests and response formatting
 
 ## 💻 Run Locally
 ```bash
